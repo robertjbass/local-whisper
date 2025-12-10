@@ -1,0 +1,41 @@
+{
+  "name": "local-whisper",
+  "version": "0.1.0",
+  "description": "Local voice-to-text transcription using whisper-cpp",
+  "author": "Bob Bass",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "local-whisper": "./bin/local-whisper.js",
+    "voice": "./bin/voice.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/robertjbass/local-whisper.git"
+  },
+  "scripts": {
+    "start": "tsx src/voice.ts",
+    "install-deps": "tsx src/install.ts",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "inquirer": "^12.3.2",
+    "ora": "^8.2.0",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.2",
+    "prettier": "^3.7.4",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@10.23.0"
+}
